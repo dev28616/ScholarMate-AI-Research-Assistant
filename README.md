@@ -115,12 +115,6 @@ Upload any research paper (e.g., arXiv, Springer, IEEE). ScholarMate will:
 
 ---
 
-## 🛡 License
-
-[MIT License](LICENSE)
-
----
-
 ## 📬 Contact
 
 **Debojyoti Mondal**
